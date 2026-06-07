@@ -1,0 +1,22 @@
+# Storing birthdays in variables 
+friend1_name = "Aryan"
+friend1_birthday = "January 15th"
+
+friend2_name = "Sanya"
+friend2_birthday = "March 22nd"
+
+friend3_name = "Kabir"
+friend3_birthday = "July 10th"
+
+friend4_name = "Ananya"
+friend4_birthday = "July 10th"
+
+friend5_name = "Ishan"
+friend5_birthday = "December 20th"
+
+# Printing the birthdays 
+print(friend1_name + ": " + friend1_birthday)
+print(friend2_name + ": " + friend2_birthday)
+print(friend3_name + ": " + friend3_birthday)
+print(friend4_name + ": " + friend4_birthday)
+print(friend5_name + ": " + friend5_birthday)
